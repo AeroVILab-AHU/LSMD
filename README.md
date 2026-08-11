@@ -38,7 +38,7 @@ Change detection in optical remote sensing imagery is susceptible to illuminatio
 
 The code will be available.
 
-The dataset can be downloaded at [Baidu netdisk](https://pan.baidu.com/s/1t-kjJZVoxxX6zSg5SWu57Q?pwd=jddu)(Password: jddu) or [Google Drive](https://drive.google.com/file/d/1fT5fI-OQGl62Qz2eADtftifs6je1YR82/view?usp=sharing).
+The data is currently being organized and will be updated later.
 
 If you have any questions about this work, you can contact me. 
 
@@ -51,7 +51,7 @@ If MSCNet or the LSMD dataset is useful or relevant to your research, please kin
 ```
 @article{wang2026multi,
   title={Multi-Modal Building Change Detection for Large-Scale Small Changes: Benchmark and Baseline},
-  author={Wang, Ye and Lu, Wei and You, Zhihui and Chen, Keyan and Liu, Tongfei and Li, Kaiyu and Chen, Hongruixuan and Shu, Qingling and Chen, Sibao},
+  author={Wang, Ye and Lu, Wei and You, Zhihui and Chen, Keyan and Liu, Tongfei and Li, Kaiyu and Chen, Hongruixuan and Shu, Qingling and Feifei Sang and Chen, Sibao},
   journal={arXiv preprint arXiv:2603.19077},
   year={2026}
 }
