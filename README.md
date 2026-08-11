@@ -51,7 +51,7 @@ If MSCNet or the LSMD dataset is useful or relevant to your research, please kin
 ```
 @article{wang2026multi,
   title={Multi-Modal Building Change Detection for Large-Scale Small Changes: Benchmark and Baseline},
-  author={Wang, Ye and Lu, Wei and You, Zhihui and Chen, Keyan and Liu, Tongfei and Li, Kaiyu and Chen, Hongruixuan and Shu, Qingling and Feifei Sang and Chen, Sibao},
+  author={Wang, Ye and Lu, Wei and You, Zhihui and Chen, Keyan and Liu, Tongfei and Li, Kaiyu and Chen, Hongruixuan and Shu, Qingling and Sang, Feifei and Chen, Sibao},
   journal={arXiv preprint arXiv:2603.19077},
   year={2026}
 }
